@@ -2,7 +2,7 @@
 name: "Freya Chant"
 role: "2025 Summer Research Assistant"
 section: "alumni"
-order: 1
+order: 2
 profileUrl: "https://www.linkedin.com/in/freya-chant-4037a0330/"
 image: "/images/team/alumni/freya-chant.jpg"
 ---

@@ -1,9 +1,8 @@
 ---
 name: "Aarshia Sawhney"
-role: "Research Assistant"
-section: "bath"
-group: "bath"
-order: 8
+role: "2026 Summer Research Assistant"
+section: "alumni"
+order: 1
 profileUrl: "https://www.linkedin.com/in/aarshia-sawhney-680135321"
 image: "/images/team/bath/aarshia-sawhney.png"
 ---

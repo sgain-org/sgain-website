@@ -2,7 +2,7 @@
 name: "Hanchi Zhao"
 role: "2025 Summer Research Assistant"
 section: "alumni"
-order: 2
+order: 3
 profileUrl: "https://linkedin.com/in/zhc1"
 image: "/images/team/alumni/hanchi-zhao.jpg"
 ---
